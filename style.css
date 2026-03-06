@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    transition: 0.5s ease;
+}
+
+.Ireng {
+    background: linear-gradient(135deg, #232526, #414345);
+    color: white;
+}
+
+.container {
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 25px;
+    background: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+.game-area {
+    margin-top: 30px;
+    height: 200px;
+    position: relative;
+    border: 2px dashed white;
+    border-radius: 15px;
+}
